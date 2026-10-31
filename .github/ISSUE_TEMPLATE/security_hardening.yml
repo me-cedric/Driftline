@@ -1,0 +1,35 @@
+name: Security hardening request
+description: Suggest a security improvement. This is not a private vulnerability report.
+labels: ["security"]
+body:
+  - type: markdown
+    attributes:
+      value: Do not post vulnerability details here. Use the security advisory link instead.
+  - type: input
+    id: area
+    attributes:
+      label: Area
+      description: Name the part of Driftline.
+    validations:
+      required: true
+  - type: textarea
+    id: hardening
+    attributes:
+      label: Suggested hardening
+      description: Say what to change.
+    validations:
+      required: true
+  - type: textarea
+    id: threat
+    attributes:
+      label: Threat reduced
+      description: Say which attack this stops.
+    validations:
+      required: false
+  - type: textarea
+    id: compat
+    attributes:
+      label: Compatibility impact
+      description: Say what could break.
+    validations:
+      required: false

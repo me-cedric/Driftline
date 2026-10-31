@@ -1,0 +1,32 @@
+name: Feature request
+description: Suggest a new feature for Driftline.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Say what is hard or missing today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Say what you want Driftline to do.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Security or privacy impact
+      description: Say if this touches credentials, host trust, deletion or transfer integrity.
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Say what you tried or considered.
+    validations:
+      required: false

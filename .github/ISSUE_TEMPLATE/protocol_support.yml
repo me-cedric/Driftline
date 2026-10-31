@@ -1,0 +1,40 @@
+name: Protocol support request
+description: Request a transfer protocol or backend.
+labels: ["protocol"]
+body:
+  - type: input
+    id: protocol
+    attributes:
+      label: Protocol
+      description: Name the protocol or backend.
+      placeholder: WebDAV
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: Say what you want to do with it.
+    validations:
+      required: true
+  - type: textarea
+    id: auth
+    attributes:
+      label: Required auth modes
+      description: List the login methods you need.
+    validations:
+      required: false
+  - type: textarea
+    id: security
+    attributes:
+      label: Security concerns
+      description: Say what risks you see.
+    validations:
+      required: false
+  - type: textarea
+    id: references
+    attributes:
+      label: Existing tools or references
+      description: Link tools, specs or other clients.
+    validations:
+      required: false
